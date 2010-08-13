@@ -5,6 +5,8 @@ Alpha version, under active development. Please do not use in production just ye
 as3swf is brought to you by Claus Wahlers and "côdeazur":http://codeazur.com.br/lab/
 
 Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contributions are very welcome.
+<a href="http://flattr.com/thing/7362/as3swf" target="_blank">
+<img src="http://api.flattr.com/button/button-static-50x60.png" title="Flattr this" border="0" /></a>
 
 -------
 
