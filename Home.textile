@@ -92,7 +92,7 @@ table{border:1px solid #ddd}.
 | 10 | x | x | DefineFont |
 | 11 | x | x | DefineText |
 | 12 | x | x | DoAction |
-| 13 | x |  | DefineFontInfo |
+| 13 | x | x | DefineFontInfo |
 | 14 | x | x | DefineSound |
 | 15 | x |  | StartSound |
 | 17 | x |  | DefineButtonSound |
@@ -106,7 +106,7 @@ table{border:1px solid #ddd}.
 | 26 | x | x | PlaceObject2 |
 | 28 | x | x | RemoveObject2 |
 | 32 | x | x | DefineShape3 |
-| 33 | x |  | DefineText2 |
+| 33 | x | x | DefineText2 |
 | 34 | x | x | DefineButton2 |
 | 35 | x | x | DefineBitsJPEG3 |
 | 36 | x | x | DefineBitsLossless2 |
@@ -123,7 +123,7 @@ table{border:1px solid #ddd}.
 | 59 | x | x | DoInitAction |
 | 60 | x |  | DefineVideoStream |
 | 61 | x | x | VideoFrame |
-| 62 | x |  | DefineFontInfo2 |
+| 62 | x | x | DefineFontInfo2 |
 | 63 | x |   | DebugID |
 | 64 | x | x | EnableDebugger2 |
 | 65 | x | x | ScriptLimits |
@@ -131,7 +131,7 @@ table{border:1px solid #ddd}.
 | 69 | x | x | FileAttributes |
 | 70 | x |  | PlaceObject3 |
 | 71 | x | x | ImportAssets2 |
-| 73 | x |  | DefineFontAlignZones |
+| 73 | x | x | DefineFontAlignZones |
 | 74 | x | x | CSMTextSettings |
 | 75 | x | x | DefineFont3 |
 | 76 | x | x | SymbolClass |
@@ -142,7 +142,7 @@ table{border:1px solid #ddd}.
 | 84 | x |  | DefineMorphShape2 |
 | 86 | x | x | DefineSceneAndFrameLabelData |
 | 87 | x | x | DefineBinaryData |
-| 88 | x |  | DefineFontName |
+| 88 | x | x | DefineFontName |
 | 89 | x |  | StartSound2 |
 | 90 | x | x | DefineBitsJPEG4 |
 | 91 | x |  | DefineFont4 |
