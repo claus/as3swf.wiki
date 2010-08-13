@@ -54,7 +54,7 @@ table{border:1px solid #ddd}.
 | 15 | x |  | StartSound |
 | 17 | x |  | DefineButtonSound |
 | 18 | x |  | SoundStreamHead |
-| 19 | x |  | SoundStreamBlock |
+| 19 | x | x | SoundStreamBlock |
 | 20 | x | x | DefineBitsLossless |
 | 21 | x | x | DefineBitsJPEG2 |
 | 22 | x |  | DefineShape2 |
@@ -78,7 +78,7 @@ table{border:1px solid #ddd}.
 | 58 | x | x | EnableDebugger |
 | 59 | x | x | DoInitAction |
 | 60 | x |  | DefineVideoStream |
-| 61 | x |  | VideoFrame |
+| 61 | x | x | VideoFrame |
 | 62 | x |  | DefineFontInfo2 |
 | 64 | x | x | EnableDebugger2 |
 | 65 | x | x | ScriptLimits |
