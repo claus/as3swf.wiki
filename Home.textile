@@ -43,13 +43,13 @@ table{border:1px solid #ddd}.
 | 5 | x | x | RemoveObject |
 | 6 | x | x | DefineBits |
 | 7 | x |  | DefineButton |
-| 8 | x |  | JPEGTables |
+| 8 | x | x | JPEGTables |
 | 9 | x | x | SetBackgroundColor |
 | 10 | x |  | DefineFont |
 | 11 | x |  | DefineText |
 | 12 | x | x | DoAction |
 | 13 | x |  | DefineFontInfo |
-| 14 | x |  | DefineSound |
+| 14 | x | x | DefineSound |
 | 15 | x |  | StartSound |
 | 17 | x |  | DefineButtonSound |
 | 18 | x |  | SoundStreamHead |
@@ -59,7 +59,7 @@ table{border:1px solid #ddd}.
 | 22 | x |  | DefineShape2 |
 | 23 | x |  | DefineButtonCxform |
 | 24 | x | x | Protect |
-| 26 | x |  | PlaceObject2 |
+| 26 | x | x | PlaceObject2 |
 | 28 | x | x | RemoveObject2 |
 | 32 | x |  | DefineShape3 |
 | 33 | x |  | DefineText2 |
@@ -96,7 +96,7 @@ table{border:1px solid #ddd}.
 | 82 | x | x | DoABC |
 | 83 | x |  | DefineShape4 |
 | 84 | x |  | DefineMorphShape2 |
-| 86 | x |  | DefineSceneAndFrameLabelData |
+| 86 | x | x | DefineSceneAndFrameLabelData |
 | 87 | x | x | DefineBinaryData |
 | 88 | x |  | DefineFontName |
 | 89 | x |  | StartSound2 |
