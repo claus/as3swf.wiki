@@ -25,11 +25,11 @@ private function completeHandler(e:Event):void {
 
 h3. Trace dumps of selected SWFs
 
-"FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt
-"DENG":http://codeazur.com.br/lab/as3swf/dumps/as3swf_deng.txt
-"YouTube":http://codeazur.com.br/lab/as3swf/dumps/as3swf_youtube.txt
-"Vimeo":http://codeazur.com.br/lab/as3swf/dumps/as3swf_vimeo.txt
-"All Your Base":http://codeazur.com.br/lab/as3swf/dumps/as3swf_ayb.txt
+"FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt %{color:#888}(SWF9)%
+"DENG":http://codeazur.com.br/lab/as3swf/dumps/as3swf_deng.txt %{color:#888}(SWF6)%
+"YouTube":http://codeazur.com.br/lab/as3swf/dumps/as3swf_youtube.txt %{color:#888}(SWF8)%
+"Vimeo":http://codeazur.com.br/lab/as3swf/dumps/as3swf_vimeo.txt %{color:#888}(SWF9)%
+"All Your Base":http://codeazur.com.br/lab/as3swf/dumps/as3swf_ayb.txt %{color:#888}(SWF4)%
 
 -------
 
