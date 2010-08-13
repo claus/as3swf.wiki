@@ -21,7 +21,7 @@ The following example is a simple AIR application that loads a SWF and exports a
   import com.codeazur.as3swf.SWF;
   import com.codeazur.as3swf.tags.ITag;
   import com.codeazur.as3swf.tags.TagDefineShape;
-  import com.codeazur.as3swf.exporters.CoreGraphicsShapeExportDocumentHandler;
+  import com.codeazur.as3swf.exporters.CoreGraphicsShapeExporter;
 
   public class Test extends Sprite
   {
@@ -40,8 +40,8 @@ The following example is a simple AIR application that loads a SWF and exports a
         var tag:ITag = swf.tags[i];
         if (tag is TagDefineShape) {
           var defineShape:TagDefineShape = tag as TagDefineShape;
-          var docHandler:CoreGraphicsShapeExportDocumentHandler = 
-            new CoreGraphicsShapeExportDocumentHandler(
+          var docHandler:CoreGraphicsShapeExporter = 
+            new CoreGraphicsShapeExporter(
               "Shape" + defineShape.shapeId + "View",
               "Claus Wahlers",
               "côdeazur brasil"
@@ -52,22 +52,22 @@ The following example is a simple AIR application that loads a SWF and exports a
       }
     }
 
-    private function writeSource(docHandler:CoreGraphicsShapeExportDocumentHandler):void {
+    private function writeSource(doc:CoreGraphicsShapeExporter):void {
       var fileName:String = "as3swf" + File.separator + docHandler.className;
       var h:File = File.desktopDirectory.resolvePath(fileName + ".h");
       var m:File = File.desktopDirectory.resolvePath(fileName + ".m");
       var stream:FileStream = new FileStream();
       stream.open(h, FileMode.WRITE);
-      stream.writeUTFBytes(docHandler.h);
+      stream.writeUTFBytes(doc.h);
       stream.close();
       stream.open(m, FileMode.WRITE);
-      stream.writeUTFBytes(docHandler.m);
+      stream.writeUTFBytes(doc.m);
       stream.close();
     }
   }
 }</code></pre>
 
-The interesting part here is the <code> completeHandler</code>. The SWF is parsed by as3swf into an internal object model. The code then iterates over all tags, and, for each DefineShape tag, exports the respective shape and writes the resulting class files to the file system. While the tag's <code>export</code> function executes, it calls back functions implemented in the document handler (see <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/IShapeExportDocumentHandler.as"><code>IShapeExportDocumentHandler</code></a> and <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/CoreGraphicsShapeExportDocumentHandler.as"><code> CoreGraphicsShapeExportDocumentHandler</code></a>), which generate the Objective-C code.
+The interesting part here is the <code> completeHandler</code>. The SWF is parsed by as3swf into an internal object model. The code then iterates over all tags, and, for each DefineShape tag, exports the respective shape and writes the resulting class files to the file system. While the tag's <code>export</code> function executes, it calls back functions implemented in the document handler (see <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/IShapeExporter.as"><code>IShapeExporter</code></a> and <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/CoreGraphicsShapeExporter.as"><code> CoreGraphicsShapeExporter</code></a>), which generate the Objective-C code.
 
 -------
 
