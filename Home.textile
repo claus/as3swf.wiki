@@ -48,7 +48,7 @@ table{border:1px solid #ddd}.
 | 9 | x | x | SetBackgroundColor |
 | 10 | x |  | DefineFont |
 | 11 | x |  | DefineText |
-| 12 | x |  | DoAction |
+| 12 | x | x | DoAction |
 | 13 | x |  | DefineFontInfo |
 | 14 | x |  | DefineSound |
 | 15 | x |  | StartSound |
@@ -76,7 +76,7 @@ table{border:1px solid #ddd}.
 | 56 | x | x | ExportAssets |
 | 57 | x | x | ImportAssets |
 | 58 | x | x | EnableDebugger |
-| 59 | x |  | DoInitAction |
+| 59 | x | x | DoInitAction |
 | 60 | x |  | DefineVideoStream |
 | 61 | x |  | VideoFrame |
 | 62 | x |  | DefineFontInfo2 |
