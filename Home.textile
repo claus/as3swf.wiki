@@ -8,7 +8,7 @@ Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contribu
 
 -------
 
-h3. Trace output for selected SWFs
+h3. Trace dumps of selected SWFs
 
 "FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt
 
