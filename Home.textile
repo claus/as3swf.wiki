@@ -8,6 +8,21 @@ Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contribu
 
 -------
 
+h3. Usage
+
+<pre><code>public function Test() {
+  var request:URLRequest = new URLRequest("any.swf");
+  var loader:URLLoader = new URLLoader();
+  loader.dataFormat = URLLoaderDataFormat.BINARY;
+  loader.addEventListener(Event.COMPLETE, completeHandler);
+  loader.load(request);
+}
+private function completeHandler(e:Event):void {
+  var swf:SWF = new SWF();
+  swf.loadBytes(URLLoader(e.target).data as ByteArray);
+  trace(swf);
+}</code></pre>
+
 h3. Trace dumps of selected SWFs
 
 "FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt
