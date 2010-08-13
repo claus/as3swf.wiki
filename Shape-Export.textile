@@ -27,6 +27,7 @@ The <code>export()</code> method expects a SAX-style callback handler instance t
 
 h3. Limitations
 
-Bitmap fills and gradient/bitmap line fills are currently not supported. Solid and gradient fills as well as solid line fills are supported though.
+- bitmap and gradient stroke fills not supported yet
+- missing convenience methods for bitmap export (to be used in combination with bitmap fills)
 
 I'm working on it.
