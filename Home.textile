@@ -105,13 +105,8 @@ table{border:1px solid #ddd}.
 h3. TODOs
 
 Tests - %{color:green}*IN PROGRESS*%
-
 ASDocs
-
 Complete support for publishing SWF from DOM - %{color:green}*IN PROGRESS*%
-
 Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..)
-
 Decompile Actions (to AS1 and AS2) and ABC (to AS3)
-
 Compile AS1 and AS2 (to Actions) and AS3 (to ABC)
