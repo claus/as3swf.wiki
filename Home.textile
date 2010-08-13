@@ -80,9 +80,9 @@ h3. SWF tag support chart
 
 h3. Roadmap
 
-* Tests (%{color:green}in progress%)
-* ASDocs (%{color:red}help needed%)
-* Complete support for publishing SWF from DOM (%{color:green}in progress%, %{color:red}help needed%)
-* Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..) (%{color:red}help needed%)
-* Decompile Actions (to AS1 and AS2) and ABC (to AS3) (%{color:red}help needed%)
-* Compile AS1 and AS2 (to Actions) and AS3 (to ABC) (%{color:red}help needed%)
+* Tests - %{color:green}in progress%
+* ASDocs - %{color:red}help needed%
+* Complete support for publishing SWF from DOM - %{color:green}in progress% - %{color:red}help needed%
+* Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..) - %{color:red}help needed%
+* Decompile Actions (to AS1 and AS2) and ABC (to AS3) - %{color:red}help needed%
+* Compile AS1 and AS2 (to Actions) and AS3 (to ABC) - %{color:red}help needed%
