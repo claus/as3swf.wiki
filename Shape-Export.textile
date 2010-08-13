@@ -25,6 +25,6 @@ h3. Limitations
 
 So far only simple strokes and fills are supported (no gradient or bitmap fills, etc). 
 
-Also, fills and strokes are currently exported in one pass which can lead to artefacts when drawing strokes.
+-Also, fills and strokes are currently exported in one pass which can lead to artefacts when drawing strokes.- (fixed)
 
 I'm working on it.
