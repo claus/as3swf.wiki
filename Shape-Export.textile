@@ -23,4 +23,8 @@ The <code>export()</code> method expects a SAX-style callback handler instance t
 
 h3. Limitations
 
-So far only simple strokes and fills are supported (no gradient or bitmap fills, etc). I'm working on it.
+So far only simple strokes and fills are supported (no gradient or bitmap fills, etc). 
+
+Also, fills and strokes are currently exported in one pass which can lead to artefacts when drawing strokes.
+
+I'm working on it.
