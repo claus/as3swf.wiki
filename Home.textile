@@ -6,6 +6,7 @@ Contact: Claus Wahlers (claus@codeazur.com.br)
 
 as3swf is brought to you by "côdeazur brasil":http://codeazur.com.br/lab/.
 
+Watch it, Clone it, Fork it - as3swf is licensed under the MIT license
 -------
 
 h3. SWF tag support chart
