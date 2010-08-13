@@ -73,7 +73,7 @@ The interesting part here is the <code> completeHandler</code>. The SWF is parse
 
 h3. A Simple Demo
 
-Here's a simple demo of a SWF whose shapes get exported to Objective-C classes using the example code above:
+Here's a simple demo of a SWF whose shapes we export to Objective-C classes using the example code above:
 
 !http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo_swf.png!:http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf
 
