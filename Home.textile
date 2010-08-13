@@ -2,7 +2,7 @@ as3swf is a low level Actionscript 3 library to parse, create, modify and publis
 
 Alpha version, under active development. Please do not use in production just yet.
 
-as3swf is brought to you by Claus Wahlers and "côdeazur brasil Ltda.":http://codeazur.com.br/lab/
+as3swf is brought to you by Claus Wahlers and "côdeazur":http://codeazur.com.br/lab/
 
 Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contributions are very welcome.
 
