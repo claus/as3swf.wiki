@@ -26,6 +26,7 @@ private function completeHandler(e:Event):void {
 h3. Trace dumps of selected SWFs
 
 "FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt
+"YouTube":http://codeazur.com.br/lab/as3swf/dumps/as3swf_youtube.txt
 
 -------
 
