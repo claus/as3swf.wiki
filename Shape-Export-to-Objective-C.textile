@@ -75,7 +75,7 @@ Here's a simple demo of a SWF whose shapes get exported to Objective-C:
 
 !http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo_swf.png!:http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf
 
-"This SWF": http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf contains only one shape (the côdeazur logo).
+"This SWF":http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf contains only one shape (the côdeazur logo).
 
 Exported to Objective-C we get the following source files:
 
