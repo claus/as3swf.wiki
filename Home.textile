@@ -16,6 +16,7 @@ h3. Trace dumps of selected SWFs
 
 h3. SWF tag support chart
 
+table{border:1px solid #ddd}.
 | *Tag ID* | *Read* | *Write* | *Tag Name* |
 | 0 | x | x | End |
 | 1 | x | x | ShowFrame |
