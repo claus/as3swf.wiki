@@ -30,9 +30,9 @@ table{border:1px solid #ddd}.
 | 34 | x | x | DefineButton2 |
 | 35 | x | x | DefineBitsJPEG3 |
 | 36 | x | x | DefineBitsLossless2 |
-| 37 | x |  | DefineEditText |
+| 37 | x | x | DefineEditText |
 | 39 | x | x | DefineSprite |
-| 41 | x |   | ProductInfo |
+| 41 | x | x  | ProductInfo |
 | 43 | x | x | FrameLabel |
 | 45 | x | x | SoundStreamHead2 |
 | 46 | x |  | DefineMorphShape |
@@ -63,6 +63,6 @@ table{border:1px solid #ddd}.
 | 86 | x | x | DefineSceneAndFrameLabelData |
 | 87 | x | x | DefineBinaryData |
 | 88 | x | x | DefineFontName |
-| 89 | x |  | StartSound2 |
+| 89 | x | x | StartSound2 |
 | 90 | x | x | DefineBitsJPEG4 |
 | 91 | x |  | DefineFont4 |
