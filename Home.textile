@@ -18,8 +18,7 @@ h3. Usage
   loader.load(request);
 }
 private function completeHandler(e:Event):void {
-  var swf:SWF = new SWF();
-  swf.loadBytes(URLLoader(e.target).data as ByteArray);
+  var swf:SWF = new SWF(URLLoader(e.target).data as ByteArray);
   trace(swf);
 }</code></pre>
 
