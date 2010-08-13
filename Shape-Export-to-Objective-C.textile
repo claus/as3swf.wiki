@@ -1,10 +1,10 @@
-With as3swf you can automatically generate Objective-C source code (Core Graphics, Quartz) from SWF Shapes, to reuse those shapes in your iPhone projects. The CoreGraphics exporter generates header (.h) and class (.m) files.
+With as3swf you can automatically generate Objective-C source code (Core Graphics, Quartz) from SWF Shapes, to reuse those shapes in your iPhone projects. The CoreGraphics exporter generates ready-to-use Objective-C header (.h) and class (.m) files.
 
 -------
 
 h3. Example
 
-The following example is a simple AIR application that loads a SWF and exports all contained shapes to Objective-C source code ready to use in iPhone projects. Source files are written to a folder "as3swf" on the Desktop.
+The following example is a simple AIR application that loads a SWF and exports all contained shapes to Objective-C source code. Source files are written to a folder "as3swf" on the Desktop, named "Shape[x]View.h" and "Shape[x]View.m" (where [x] is the ShapeID).
 
 <pre><code>package 
 {
