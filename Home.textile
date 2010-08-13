@@ -83,7 +83,7 @@ table{border:1px solid #ddd}.
 | 0 | x | x | End |
 | 1 | x | x | ShowFrame |
 | 2 | x | x | DefineShape |
-| 4 | x |  | PlaceObject |
+| 4 | x | x | PlaceObject |
 | 5 | x | x | RemoveObject |
 | 6 | x | x | DefineBits |
 | 7 | x |  | DefineButton |
