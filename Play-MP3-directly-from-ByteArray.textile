@@ -6,7 +6,7 @@ What needs to be done is the following:
  # Load that SWF via Loader::loadBytes
  # Instantiate the class bound to the sound asset
 
-Obviously, the most tricky chore to tackle here is to create the SWF with the embedded MP3. We'll just start by creating a dummy SWF using a dummy MP3 to see how it has to look like, in order to recreate the structure dynamically later.
+Obviously, the challenge is to create the SWF with the embedded MP3. We'll just start by creating a dummy SWF using a dummy MP3 to see how it has to look like, in order to recreate the structure dynamically later.
 
 <pre><code>package 
 {
@@ -19,9 +19,9 @@ Obviously, the most tricky chore to tackle here is to create the SWF with the em
    }
 }</code></pre>
 
-This does nothing more than embed the MP3 and bind it to a Sound class definition. When we load the resulting SWF into our master SWF, we can instantiate the class and get an instance of a Sound object containing the MP3, which we can play back.
+This embeds the MP3 and binds it to a Sound class definition. When we load the resulting SWF into our master SWF, we can instantiate the class and get an instance of a Sound object containing the MP3, which we can play back.
 
-Here's how a SWF created from the above source looks like:
+Here's how a SWF created from the above source looks like. It contains 8 tags as follows:
 
 <pre><code>[69:FileAttributes] AS3: true, HasMetadata: false, UseDirectBlit: false, UseGPU: false, UseNetwork: false
 [09:SetBackgroundColor] Color: ffffffff
@@ -37,8 +37,6 @@ Here's how a SWF created from the above source looks like:
 [01:ShowFrame] 
 [00:End]</code></pre>
 
-The interesting tags are the following three:
-
  # <code>DefineSound</code> contains the embedded MP3. The dummy MP3 we used was a 44kHz, 16bit, stereo MP3, containing a total of 6867072 sound samples. It is an asset in the SWF's internal library which is identified by ID 1.
  # <code>DoABC</code> contains all Actionscript bytecode, here the document class and the Sound class definition.
  # <code>SymbolClass</code> binds Actionscript classes to library assets, in our case the document class <code>MP3Wrapper</code>, and most importantly the class definition <code>MP3Wrapper_soundClass</code> which is bound to the library asset with ID 1 (which happens to be our embedded sound).
@@ -47,7 +45,7 @@ We'll just reuse all tags above including <code>DoABC</code> and <code>SymbolCla
 
 <code>DefineSound</code> contains the raw sound data (here MP3), along with some flags that tell the Flash Player about some characteristics of that data, such as the number of samples, the sampling rate, the size of the samples, whether it's mono or stereo, and the library ID (which is always 1 as we only have one library asset).
 
-The TagDefineSound class features a very convenient factory method to create itself from an MP3, called createWithMP3. This method scans the MP3 to automatically determine the number of samples contained in the MP3, as well as the sampling rate etc:
+The TagDefineSound class features a very convenient factory method to create itself from an MP3, called createWithMP3. This method scans the MP3 to automatically determine the number of samples contained in the MP3, as well as the sampling rate etc. It strips ID3 metadata and embeds the raw MP3.
 
 <pre><code>var defineSound:TagDefineSound = TagDefineSound.createWithMP3(1, mp3);</code></pre>
 
