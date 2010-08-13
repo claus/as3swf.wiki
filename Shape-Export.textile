@@ -17,7 +17,7 @@ private function completeHandler(e:Event):void {
   }
 }</code></pre>
 
-The <code>export()</code> method expects a SAX-style callback handler instance that implements <code>IShapeExportDocumentHandler</code>. If no such handler is provided, it uses <code>DefaultShapeExportDocumentHandler</code> which simply traces Actionscript commands to the console.
+The <code>export()</code> method expects a SAX-style callback handler instance that implements <code>IShapeExportDocumentHandler</code>. If no such handler is provided, it uses <code>DefaultShapeExportDocumentHandler</code> which simply traces Actionscript Drawing API commands to the console.
 
 --------
 
