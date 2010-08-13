@@ -78,10 +78,7 @@ h3. Trace dumps of selected SWFs
 
 h3. TODOs, Roadmap
 
-Tests - %{color:green}*IN PROGRESS*%
+Tests
 ASDocs
 Complete support for publishing SWF from DOM - %{color:green}*IN PROGRESS*%
 Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..)
-Add parseXML and publishXML methods to import from and export to a swfmill like XML
-Decompile Actions (to AS1 and AS2) and ABC (to AS3)
-Compile AS1 and AS2 (to Actions) and AS3 (to ABC)
