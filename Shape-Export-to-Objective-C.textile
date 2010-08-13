@@ -67,7 +67,7 @@ The following example is a simple AIR application that loads a SWF and exports a
   }
 }</code></pre>
 
-The interesting part here is the <code> completeHandler</code>. The SWF is parsed by as3swf into an internal object model. The code then iterates over all tags, and, for each DefineShape tag, exports the respective shape and writes the resulting class files to the file system. While the tag's <code>export</code> function executes, it calls back functions defined in the document handler (see <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/IShapeExportDocumentHandler.as"><code>IShapeExportDocumentHandler</code></a> and <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/CoreGraphicsShapeExportDocumentHandler.as"><code> CoreGraphicsShapeExportDocumentHandler</code></a>), which generate the Objective-C code.
+The interesting part here is the <code> completeHandler</code>. The SWF is parsed by as3swf into an internal object model. The code then iterates over all tags, and, for each DefineShape tag, exports the respective shape and writes the resulting class files to the file system. While the tag's <code>export</code> function executes, it calls back functions implemented in the document handler (see <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/IShapeExportDocumentHandler.as"><code>IShapeExportDocumentHandler</code></a> and <a href="http://github.com/claus/as3swf/tree/master/src/com/codeazur/as3swf/exporters/CoreGraphicsShapeExportDocumentHandler.as"><code> CoreGraphicsShapeExportDocumentHandler</code></a>), which generate the Objective-C code.
 
 -------
 
