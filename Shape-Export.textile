@@ -8,8 +8,7 @@ With as3swf you can export any shape contained in a SWF, including font shapes o
   loader.load(request);
 }
 private function completeHandler(e:Event):void {
-  var swf:SWF = new SWF();
-  swf.loadBytes(URLLoader(e.target).data as ByteArray);
+  var swf:SWF = new SWF(URLLoader(e.target).data as ByteArray);
   for (var i:uint = 0; i < swf.tags.length; i++) {
     var tag:ITag = swf.tags[i];
     if (tag is TagDefineShape) {
