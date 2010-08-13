@@ -181,13 +181,11 @@ Here's a simple demo of a SWF whose shapes we export to Objective-C classes usin
     [01:ShowFrame] 
     [00:End]</code></pre>
 
-Exported to Objective-C we get the following source files:
+Exporting to Objective-C, as3swf generates the following source files:
 
 <script src="http://gist.github.com/186719.js"></script>
 
 <script src="http://gist.github.com/186722.js"></script>
-
--------
 
 The final result, integrated in a simple iPhone project:
 
