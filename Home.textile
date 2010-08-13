@@ -80,5 +80,5 @@ h3. TODOs, Roadmap
 
 Tests
 ASDocs
-Complete support for publishing SWF from DOM - %{color:green}*IN PROGRESS*%
+-Complete support for publishing SWF from DOM- - %{color:green}*DONE*%
 Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..)
