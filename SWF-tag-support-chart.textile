@@ -35,7 +35,7 @@ table{border:1px solid #ddd}.
 | 41 | x | x  | ProductInfo |
 | 43 | x | x | FrameLabel |
 | 45 | x | x | SoundStreamHead2 |
-| 46 | x |  | DefineMorphShape |
+| 46 | x | x | DefineMorphShape |
 | 48 | x | x | DefineFont2 |
 | 56 | x | x | ExportAssets |
 | 57 | x | x | ImportAssets |
@@ -59,7 +59,7 @@ table{border:1px solid #ddd}.
 | 78 | x |  | DefineScalingGrid |
 | 82 | x | x | DoABC |
 | 83 | x | x | DefineShape4 |
-| 84 | x |  | DefineMorphShape2 |
+| 84 | x | x | DefineMorphShape2 |
 | 86 | x | x | DefineSceneAndFrameLabelData |
 | 87 | x | x | DefineBinaryData |
 | 88 | x | x | DefineFontName |
