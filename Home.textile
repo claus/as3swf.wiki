@@ -10,17 +10,58 @@ Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contribu
 
 h3. Usage
 
-<pre><code>public function Test() {
-  var request:URLRequest = new URLRequest("any.swf");
-  var loader:URLLoader = new URLLoader();
-  loader.dataFormat = URLLoaderDataFormat.BINARY;
-  loader.addEventListener(Event.COMPLETE, completeHandler);
-  loader.load(request);
-}
-private function completeHandler(e:Event):void {
-  var swf:SWF = new SWF(URLLoader(e.target).data as ByteArray);
-  trace(swf);
-}</code></pre>
+Open the Flash IDE. Create a new AS3 project. Add as3swf.swc. Put this on frame one:
+
+<pre><code>import com.codeazur.as3swf.SWF;
+var swf:SWF = new SWF(root.loaderInfo.bytes);
+trace(swf);</code></pre>
+
+Result: Traces an object dump of itself
+
+<pre><code>[SWF] Version: 10, FileLength: 147508, FileLengthCompressed: 147508, FrameSize: (550,400), FrameRate: 24, FrameCount: 1, Tags: 7
+  Tags:
+    [69:FileAttributes] AS3: true, HasMetadata: false, UseDirectBlit: false, UseGPU: false, UseNetwork: false
+    [09:SetBackgroundColor] Color: #FFFFFF
+    [86:DefineSceneAndFrameLabelData] 
+      Scenes:
+        [0] Offset: 0, Name: Scene 1
+    [82:DoABC] Lazy: true, Length: 147408
+    [76:SymbolClass] 
+      Symbols:
+        [0] TagID: 0, Name: Untitled_fla.MainTimeline
+    [01:ShowFrame] 
+    [00:End] 
+</code></pre>
+
+Now draw a rectangle on stage, with solid stroke and fill. Run it again. Result:
+
+<pre><code>[SWF] Version: 10, FileLength: 147573, FileLengthCompressed: 147573, FrameSize: (550,400), FrameRate: 24, FrameCount: 1, Tags: 9
+  Tags:
+    [69:FileAttributes] AS3: true, HasMetadata: false, UseDirectBlit: false, UseGPU: false, UseNetwork: false
+    [09:SetBackgroundColor] Color: #FFFFFF
+    [86:DefineSceneAndFrameLabelData] 
+      Scenes:
+        [0] Offset: 0, Name: Scene 1
+    [83:DefineShape4] ID: 1, ShapeBounds: (590,2810,430,1970), EdgeBounds: (600,2800,440,1960)
+      FillStyles:
+        [1] [SWFFillStyle] Type: 0 (solid), Color: ffff0000
+      LineStyles:
+        [1] [SWFLineStyle2] Width: 20, StartCaps: round, EndCaps: round, Joint: round, Color: ff000000
+      ShapeRecords:
+        [SWFShapeRecordStyleChange] MoveTo: 2800,1960, FillStyle1: 1, LineStyle: 1
+        [SWFShapeRecordStraightEdge] Horizontal: -2200
+        [SWFShapeRecordStraightEdge] Vertical: -1520
+        [SWFShapeRecordStraightEdge] Horizontal: 2200
+        [SWFShapeRecordStraightEdge] Vertical: 1520
+        [SWFShapeRecordEnd]
+    [26:PlaceObject2] Depth: 1, CharacterID: 1, Matrix: (1,1,0,0,0,0)
+    [82:DoABC] Lazy: true, Length: 147408
+    [76:SymbolClass] 
+      Symbols:
+        [0] TagID: 0, Name: Untitled_fla.MainTimeline
+    [01:ShowFrame] 
+    [00:End]</code></pre>
+
 
 h3. Trace dumps of selected SWFs
 
