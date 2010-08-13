@@ -33,7 +33,9 @@ Result: Traces an object dump of itself
     [00:End] 
 </code></pre>
 
-Now draw a rectangle on stage, with solid stroke and fill. Run it again. Result:
+Now draw a rectangle on stage, with solid stroke and fill. Run the SWF again. 
+
+Result: The object dump shows an additional <code>DefineShape</code> tag (which defines the geometry and style of the rectangular shape we have drawn on stage) along with a <code>PlaceObject</code> tag (which places the previously defined shape on the display list at a certain depth):
 
 <pre><code>[SWF] Version: 10, FileLength: 147573, FileLengthCompressed: 147573, FrameSize: (550,400), FrameRate: 24, FrameCount: 1, Tags: 9
   Tags:
