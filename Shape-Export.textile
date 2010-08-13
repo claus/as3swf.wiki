@@ -1,4 +1,4 @@
-With as3swf you can export any shape contained in a SWF, including font shapes of embedded fonts, to virtually any other format. You can redraw shapes with Actionscript at runtime, or export source code (e.g. Actionscript, <a href="shape-export-to-objective-c">Objective-C</a>, SVG, Degrafa, FXG), or do whatever you feel like doing with it. Reuse your existing Flash vector art on other platforms.
+With as3swf you can export any shape contained in a SWF, including font shapes of embedded fonts, to virtually any other format. You can redraw shapes with Actionscript at runtime, or export source code (e.g. Actionscript, <a href="shape-export-to-objective-c">Objective-C</a>, SVG, Degrafa, <a href="shape-export-to-fxg">FXG</a>), or do whatever you feel like doing with it. Reuse your existing Flash vector art on other platforms.
 
 -------
 
@@ -13,21 +13,30 @@ h3. Usage
 }
 private function completeHandler(e:Event):void {
   var swf:SWF = new SWF(URLLoader(e.target).data as ByteArray);
+  var doc:AS3ShapeExporter = new AS3ShapeExporter(swf);
   for (var i:uint = 0; i < swf.tags.length; i++) {
     var tag:ITag = swf.tags[i];
     if (tag is TagDefineShape) {
-      TagDefineShape(tag).export();
+      TagDefineShape(tag).export(doc);
+      trace(doc.actionScript);
     }
   }
 }</code></pre>
 
-The <code>export()</code> method expects a SAX-style callback handler instance that implements <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/IShapeExportDocumentHandler.as"><code>IShapeExportDocumentHandler</code></a>. If no such handler is provided, it uses <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/DefaultShapeExportDocumentHandler.as"><code>DefaultShapeExportDocumentHandler</code></a> which simply traces Actionscript Drawing API commands to the console.
+The <code>export()</code> method expects a SAX-style callback handler instance that implements <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/IShapeExporter.as"><code>IShapeExporter</code></a>. If no such handler is provided, it uses <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/DefaultShapeExporter.as"><code>DefaultShapeExporter</code></a> which does nothing.
+
+Currently available shape exporters are:
+
+- <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/AS3ShapeExporter.as"><code>AS3ShapeExporter</code></a>
+- <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/AS3GraphicsDataShapeExporter.as"><code>AS3GraphicsDataShapeExporter</code></a>
+- <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/CoreGraphicsShapeExporter.as"><code>CoreGraphicsShapeExporter</code></a>
+- <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/FXGShapeExporter.as"><code>FXGShapeExporter</code></a>
 
 --------
 
 h3. Limitations
 
-- bitmap and gradient stroke fills not supported yet
+- bitmap fills not supported yet
 - missing convenience methods for bitmap export (to be used in combination with bitmap fills)
 
 I'm working on it.
