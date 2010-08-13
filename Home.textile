@@ -86,11 +86,11 @@ table{border:1px solid #ddd}.
 | 4 | x | x | PlaceObject |
 | 5 | x | x | RemoveObject |
 | 6 | x | x | DefineBits |
-| 7 | x |  | DefineButton |
+| 7 | x | x | DefineButton |
 | 8 | x | x | JPEGTables |
 | 9 | x | x | SetBackgroundColor |
-| 10 | x |  | DefineFont |
-| 11 | x |  | DefineText |
+| 10 | x | x | DefineFont |
+| 11 | x | x | DefineText |
 | 12 | x | x | DoAction |
 | 13 | x |  | DefineFontInfo |
 | 14 | x | x | DefineSound |
@@ -107,7 +107,7 @@ table{border:1px solid #ddd}.
 | 28 | x | x | RemoveObject2 |
 | 32 | x | x | DefineShape3 |
 | 33 | x |  | DefineText2 |
-| 34 | x |  | DefineButton2 |
+| 34 | x | x | DefineButton2 |
 | 35 | x | x | DefineBitsJPEG3 |
 | 36 | x | x | DefineBitsLossless2 |
 | 37 | x |  | DefineEditText |
@@ -116,7 +116,7 @@ table{border:1px solid #ddd}.
 | 43 | x | x | FrameLabel |
 | 45 | x | x | SoundStreamHead2 |
 | 46 | x |  | DefineMorphShape |
-| 48 | x |  | DefineFont2 |
+| 48 | x | x | DefineFont2 |
 | 56 | x | x | ExportAssets |
 | 57 | x | x | ImportAssets |
 | 58 | x | x | EnableDebugger |
@@ -133,7 +133,7 @@ table{border:1px solid #ddd}.
 | 71 | x | x | ImportAssets2 |
 | 73 | x |  | DefineFontAlignZones |
 | 74 | x | x | CSMTextSettings |
-| 75 | x |  | DefineFont3 |
+| 75 | x | x | DefineFont3 |
 | 76 | x | x | SymbolClass |
 | 77 | x | x | Metadata |
 | 78 | x |  | DefineScalingGrid |
