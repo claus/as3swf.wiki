@@ -6,6 +6,8 @@ Contact: Claus Wahlers (claus@codeazur.com.br)
 
 as3swf is brought to you by "côdeazur brasil":http://codeazur.com.br/lab/.
 
+-------
+
 h3. SWF tag support chart
 
 | *Tag ID* | *Read* | *Write* | *Tag Name* |
@@ -73,6 +75,8 @@ h3. SWF tag support chart
 | 89 | x |  | StartSound2 |
 | 90 | x | x | DefineBitsJPEG4 |
 | 91 | x |  | DefineFont4 |
+
+-------
 
 h3. Roadmap
 
