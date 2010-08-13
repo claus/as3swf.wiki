@@ -75,13 +75,15 @@ Here's a simple demo of a SWF whose shapes get exported to Objective-C:
 
 !http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo_swf.png!:http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf
 
-This SWF contains one shape (the côdeazur logo).
+"This SWF": http://codeazur.com.br/stuff/as3swf/iphone/codeazur_logo.swf contains only one shape (the côdeazur logo).
 
 Exported to Objective-C we get the following source files:
 
 <script src="http://gist.github.com/186719.js"></script>
 
 <script src="http://gist.github.com/186722.js"></script>
+
+-------
 
 The final result, integrated in a simple iPhone project:
 
