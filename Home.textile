@@ -1,10 +1,12 @@
-as3swf is a low level Actionscript 3 library to parse, create, modify and publish SWF files.
+*as3swf* is a low level Actionscript 3 library to parse, create, modify and publish SWF files.
 
-Alpha version, under active development. Please do not use in production just yet.
+Alpha version, under active development. Please do not use in production just yet. Contributions are very welcome.
+
+Contact: Claus Wahlers (claus@codeazur.com.br). as3swf is brought to you by "côdeazur brasil":http://codeazur.com.br/lab/.
 
 h3. SWF tag support chart
 
-| Tag ID | Read | Write | Tag Name |
+| *Tag ID* | *Read* | *Write* | *Tag Name* |
 | 0 | x | x | End |
 | 1 | x | x | ShowFrame |
 | 2 | x |  | DefineShape |
@@ -69,3 +71,11 @@ h3. SWF tag support chart
 | 89 | x |  | StartSound2 |
 | 90 | x | x | DefineBitsJPEG4 |
 | 91 | x |  | DefineFont4 |
+
+h3. Roadmap
+
+* Tests
+* Complete support for publishing SWF from DOM
+* Provide convenience methods to import/export various types of assets (bitmaps, sounds, fonts, ..)
+* Decompile Actions (to AS1 and AS2) and ABC (to AS3)
+* Compile AS1 and AS2 (to Actions) and AS3 (to ABC)
