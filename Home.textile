@@ -15,11 +15,11 @@ h3. SWF tag support chart
 | 1 | x | x | ShowFrame |
 | 2 | x |  | DefineShape |
 | 4 | x |  | PlaceObject |
-| 5 | x |  | RemoveObject |
+| 5 | x | x | RemoveObject |
 | 6 | x | x | DefineBits |
 | 7 | x |  | DefineButton |
 | 8 | x |  | JPEGTables |
-| 9 | x |  | SetBackgroundColor |
+| 9 | x | x | SetBackgroundColor |
 | 10 | x |  | DefineFont |
 | 11 | x |  | DefineText |
 | 12 | x |  | DoAction |
@@ -33,9 +33,9 @@ h3. SWF tag support chart
 | 21 | x | x | DefineBitsJPEG2 |
 | 22 | x |  | DefineShape2 |
 | 23 | x |  | DefineButtonCxform |
-| 24 | x |  | Protect |
+| 24 | x | x | Protect |
 | 26 | x |  | PlaceObject2 |
-| 28 | x |  | RemoveObject2 |
+| 28 | x | x | RemoveObject2 |
 | 32 | x |  | DefineShape3 |
 | 33 | x |  | DefineText2 |
 | 34 | x |  | DefineButton2 |
@@ -43,18 +43,18 @@ h3. SWF tag support chart
 | 36 | x | x | DefineBitsLossless2 |
 | 37 | x |  | DefineEditText |
 | 39 | x | x | DefineSprite |
-| 43 | x |  | FrameLabel |
+| 43 | x | x | FrameLabel |
 | 45 | x |  | SoundStreamHead2 |
 | 46 | x |  | DefineMorphShape |
 | 48 | x |  | DefineFont2 |
 | 56 | x | x | ExportAssets |
 | 57 | x | x | ImportAssets |
-| 58 | x |  | EnableDebugger |
+| 58 | x | x | EnableDebugger |
 | 59 | x |  | DoInitAction |
 | 60 | x |  | DefineVideoStream |
 | 61 | x |  | VideoFrame |
 | 62 | x |  | DefineFontInfo2 |
-| 64 | x |  | EnableDebugger2 |
+| 64 | x | x | EnableDebugger2 |
 | 65 | x | x | ScriptLimits |
 | 66 | x | x | SetTabIndex |
 | 69 | x | x | FileAttributes |
@@ -66,7 +66,7 @@ h3. SWF tag support chart
 | 76 | x | x | SymbolClass |
 | 77 | x | x | Metadata |
 | 78 | x |  | DefineScalingGrid |
-| 82 | x |  | DoABC |
+| 82 | x | x | DoABC |
 | 83 | x |  | DefineShape4 |
 | 84 | x |  | DefineMorphShape2 |
 | 86 | x |  | DefineSceneAndFrameLabelData |
