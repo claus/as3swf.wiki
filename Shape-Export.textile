@@ -1,4 +1,4 @@
-With as3swf you can export any shape contained in a SWF, including font shapes of embedded fonts, to any format. You can redraw shapes with Actionscript at runtime, or export source code (Actionscript, Objective-C, SVG, ...).
+With as3swf you can export any shape contained in a SWF, including font shapes of embedded fonts, to any format. You can redraw shapes with Actionscript at runtime, or export source code (Actionscript, Objective-C, SVG, etc).
 
 <pre><code>public function ShapeExport() {
   var request:URLRequest = new URLRequest("any.swf");
