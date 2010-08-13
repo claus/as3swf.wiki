@@ -46,9 +46,9 @@ Result: The object dump shows an additional <code>DefineShape</code> tag (which 
         [0] Offset: 0, Name: Scene 1
     [83:DefineShape4] ID: 1, ShapeBounds: (590,2810,430,1970), EdgeBounds: (600,2800,440,1960)
       FillStyles:
-        [1] [SWFFillStyle] Type: 0 (solid), Color: ffff0000
+        [1] [SWFFillStyle] Type: 0 (solid), Color: #FF0000/FF
       LineStyles:
-        [1] [SWFLineStyle2] Width: 20, StartCaps: round, EndCaps: round, Joint: round, Color: ff000000
+        [1] [SWFLineStyle2] Width: 20, StartCaps: round, EndCaps: round, Joint: round, Color: #000000/FF
       ShapeRecords:
         [SWFShapeRecordStyleChange] MoveTo: 2800,1960, FillStyle1: 1, LineStyle: 1
         [SWFShapeRecordStraightEdge] Horizontal: -2200
