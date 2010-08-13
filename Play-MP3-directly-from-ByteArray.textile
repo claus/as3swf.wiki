@@ -6,7 +6,7 @@ What needs to be done is the following:
  # Load that SWF via Loader::loadBytes
  # Instantiate the class bound to the sound asset
 
-Obviously, the most tricky chore to tackle here is to create the SWF with the embedded MP3. We'll just start by creating a master SWF using a dummy MP3 to see how it has to look like, in order to recreate the structure dynamically.
+Obviously, the most tricky chore to tackle here is to create the SWF with the embedded MP3. We'll just start by creating a dummy SWF using a dummy MP3 to see how it has to look like, in order to recreate the structure dynamically later.
 
 <pre><code>package 
 {
@@ -19,7 +19,7 @@ Obviously, the most tricky chore to tackle here is to create the SWF with the em
    }
 }</code></pre>
 
-This does nothing more than embed the MP3 and bind it to a Sound class definition. When we load the resulting SWF into our master SWF later, we can instantiate the class and get an instance of a Sound object containing the MP3, which we can play back.
+This does nothing more than embed the MP3 and bind it to a Sound class definition. When we load the resulting SWF into our master SWF, we can instantiate the class and get an instance of a Sound object containing the MP3, which we can play back.
 
 Here's how a SWF created from the above source looks like:
 
