@@ -28,6 +28,7 @@ h3. Trace dumps of selected SWFs
 "AYB3":http://codeazur.com.br/lab/as3swf/dumps/as3swf_ayb.txt
 "FC64":http://codeazur.com.br/lab/as3swf/dumps/as3swf_fc64.txt
 "YouTube":http://codeazur.com.br/lab/as3swf/dumps/as3swf_youtube.txt
+"Vimeo":http://codeazur.com.br/lab/as3swf/dumps/as3swf_vimeo.txt
 
 -------
 
