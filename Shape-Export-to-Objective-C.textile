@@ -4,7 +4,7 @@ With as3swf you can automatically generate Objective-C source code (Core Graphic
 
 h3. Example
 
-The following example is a simple AIR application that loads a SWF and exports all contained shapes to Objective-C source code. Source files are written to a folder "as3swf" on the Desktop, named "Shape[x]View.h" and "Shape[x]View.m" (where [x] is the ShapeID).
+The following example is a simple AIR application that loads a SWF and exports all contained shapes to Objective-C source code. Source files are written to a folder "as3swf" on the Desktop, named "Shape[x]View.h" and "Shape[x]View.m" (where [x] is the Shape ID).
 
 <pre><code>package 
 {
