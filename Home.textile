@@ -10,7 +10,7 @@ Watch it, Clone it, Fork it - as3swf is licensed under the MIT license. Contribu
 
 h3. Usage
 
-Open the Flash IDE. Create a new AS3 project. Add as3swf.swc. Put this on frame one:
+Open the Flash IDE. Create a new AS3 project. Add "as3swf.swc":http://github.com/claus/as3swf/blob/master/lib/as3swf.swc. Put this code on frame one:
 
 <pre><code>import com.codeazur.as3swf.SWF;
 var swf:SWF = new SWF(root.loaderInfo.bytes);
