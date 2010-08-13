@@ -64,6 +64,7 @@ Result: The object dump shows an additional <code>DefineShape</code> tag (which 
     [01:ShowFrame] 
     [00:End]</code></pre>
 
+-------
 
 h3. Trace dumps of selected SWFs
 
