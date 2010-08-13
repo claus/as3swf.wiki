@@ -14,14 +14,14 @@ table{border:1px solid #ddd}.
 | 12 | x | x | DoAction |
 | 13 | x | x | DefineFontInfo |
 | 14 | x | x | DefineSound |
-| 15 | x |  | StartSound |
-| 17 | x |  | DefineButtonSound |
+| 15 | x | x | StartSound |
+| 17 | x | x | DefineButtonSound |
 | 18 | x | x | SoundStreamHead |
 | 19 | x | x | SoundStreamBlock |
 | 20 | x | x | DefineBitsLossless |
 | 21 | x | x | DefineBitsJPEG2 |
 | 22 | x | x | DefineShape2 |
-| 23 | x |  | DefineButtonCxform |
+| 23 | x | x | DefineButtonCxform |
 | 24 | x | x | Protect |
 | 26 | x | x | PlaceObject2 |
 | 28 | x | x | RemoveObject2 |
