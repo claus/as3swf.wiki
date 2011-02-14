@@ -51,4 +51,4 @@ The TagDefineSound class features a very convenient factory method to create its
 
 Here is the source code to create a SWF with an embedded MP3 at runtime, and play that MP3:
 
-<script src="http://gist.github.com/218226.js"></script>
+[[http://gist.github.com/218226|http://gist.github.com/218226]]
