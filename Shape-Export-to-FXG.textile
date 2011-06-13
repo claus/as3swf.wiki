@@ -1,13 +1,11 @@
 With as3swf you can generate FXG from SWF Shapes, to reuse those shapes in your Flex 4 projects or with various other Adobe tools. 
 
--------
-
 h3. Example
 
 The following code exports a SWF shape to FXG:
 
-<script src="http://gist.github.com/388597.js?file=gistfile1.as"></script>
+"http://gist.github.com/388597":http://gist.github.com/388597
 
 This is the FXG of an example rectangular shape with a linear gradient stroke and a radial gradient fill, exported by as3swf:
 
-<script src="http://gist.github.com/388592.js?file=gistfile1.xml"></script>
+"http://gist.github.com/388592":http://gist.github.com/388592
