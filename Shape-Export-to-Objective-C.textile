@@ -42,7 +42,9 @@ The following example is a simple AIR application that loads a SWF and exports a
           var defineShape:TagDefineShape = tag as TagDefineShape;
           var docHandler:CoreGraphicsShapeExporter = 
             new CoreGraphicsShapeExporter(
+              swf,
               "Shape" + defineShape.shapeId + "View",
+              "as3swf",
               "Claus Wahlers",
               "côdeazur brasil"
             );
@@ -53,7 +55,7 @@ The following example is a simple AIR application that loads a SWF and exports a
     }
 
     private function writeSource(doc:CoreGraphicsShapeExporter):void {
-      var fileName:String = "as3swf" + File.separator + docHandler.className;
+      var fileName:String = "as3swf" + File.separator + doc.className;
       var h:File = File.desktopDirectory.resolvePath(fileName + ".h");
       var m:File = File.desktopDirectory.resolvePath(fileName + ".m");
       var stream:FileStream = new FileStream();
