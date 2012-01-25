@@ -12,6 +12,8 @@ Currently available shape exporters are:
 - <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/FXGShapeExporter.as"><code>FXGShapeExporter</code></a>
 - <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/SVGShapeExporter.as"><code>SVGShapeExporter</code></a>
 - <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/JSCanvasShapeExporter.as"><code>JSCanvasShapeExporter</code></a> (JavaScript Canvas code generator)
+- <a href="http://github.com/claus/as3swf/blob/master/src/com/codeazur/as3swf/exporters/JSONShapeExporter.as"><code>JSONShapeExporter</code></a> (JSON generator)
+
 
 -------
 
